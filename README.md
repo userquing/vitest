@@ -1,4 +1,4 @@
-# fishstick
+# starterapp
 
 右クリックから Google カレンダーに予定を投稿できる Chrome 拡張です。  
 正規表現を使用して、日付とタイトルを自動で抜き出します。  
