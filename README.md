@@ -1,8 +1,8 @@
-# Right-Click to Calendar
+# rhymer
 
 右クリックから Google カレンダーに予定を投稿できる Chrome 拡張です。  
 正規表現を使用して、日付とタイトルを自動で抜き出します。  
-ストアの URL: <https://chrome.google.com/webstore/detail/right-click-to-calendar/femihkgadmhfmdlkjjfjcgleppfggadk?hl=ja>
+ストアの URL: <https://chrome.google.com/webstore/detail/rhymer/femihkgadmhfmdlkjjfjcgleppfggadk?hl=ja>
 
 ## 動作確認環境
 
@@ -14,7 +14,7 @@
 ## 拡張機能の呼び出し方
 
 ブラウザ上でカレンダーに登録したいテキストを選択して右クリックしてください。  
-詳細は[拡張の配布ページ](https://chrome.google.com/webstore/detail/right-click-to-calendar/femihkgadmhfmdlkjjfjcgleppfggadk?hl=ja)を参照してください。
+詳細は[拡張の配布ページ](https://chrome.google.com/webstore/detail/rhymer/femihkgadmhfmdlkjjfjcgleppfggadk?hl=ja)を参照してください。
 
 ## 問題がある場合
 
